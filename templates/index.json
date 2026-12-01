@@ -15,34 +15,34 @@
         "177ec424-4f77-417c-abfd-95b841c1986f": {
           "type": "image",
           "settings": {
-            "image": "shopify://shop_images/Untitled_-_13_August_2026_at_10.36.41-3.png",
-            "mobile_image": "shopify://shop_images/Untitled_-_13_August_2026_at_10.36.41-3.png",
+            "image": "shopify://shop_images/Untitled-30September2026at11.14.28-3.png",
+            "mobile_image": "shopify://shop_images/Untitled-30September2026at11.14.28-3.png",
             "apply_overlay": true,
             "fifty_fifty": true,
-            "content_position": "middleCenter",
-            "subheading": "<p><em>Final Hours&nbsp;</em></p>",
-            "title": "<p><em>Up To 15% Off Sitewide</em></p>",
-            "description": "<p>For a limited time, enjoy up to 15% off selected pieces across our collections, now including <strong>Ready To Wear</strong>.</p><p>&nbsp;You’ll find our most-loved fine jewellery alongside everyday pieces made to be treasured long after Christmas has passed.</p>",
+            "content_position": "bottomLeft",
+            "subheading": "<p><em>Christmas Gift Guide</em></p>",
+            "title": "<p><em>Just In Time</em></p>",
+            "description": "<p>When the moment calls for something special, our&nbsp;<em>Just-In-Time</em> collection brings together a selection of pieces curated with gifting in mind. The perfect gifts when you want to give something meaningful, beautiful, and instantly cherished.</p>",
             "colour_style": "light",
             "button_1_text": "Shop Now",
-            "button_1_link": "https://www.nataliemariejewellery.com/collections/ready-to-wear-1?filter.p.m.custom.filter_metal=Yellow+Gold&page=1",
+            "button_1_link": "shopify://collections/just-in-time",
             "button_style": "underline"
           }
         },
         "template--16086483075241__097f4421-1065-41b5-b18d-fa4b0294968a-16774726526107df29-0": {
           "type": "image",
           "settings": {
-            "image": "shopify://shop_images/For_pieces_with_meaning_1.png",
+            "image": "shopify://shop_images/Untitled_-_26_August_2026_at_14.54.19.png",
             "mobile_image": "shopify://shop_images/For_pieces_with_meaning_1.png",
             "apply_overlay": true,
             "fifty_fifty": true,
-            "content_position": "middleCenter",
-            "subheading": "<p><em>With love, from us to you</em></p>",
-            "title": "<p><em>Enjoy up to 15% off&nbsp;</em></p>",
-            "description": "<p>Our love letter, extending gratitude for trusting us with your stories. <strong>Enjoy up to 15% off made-to-order pieces.</strong></p><p>Thoughtfully handcrafted to order, for the people and moments that mean the most.</p>",
+            "content_position": "bottomRight",
+            "subheading": "<p><em>A Moment to Look Forward To</em></p>",
+            "title": "<p><em>Planning A 2027 &nbsp;Proposal?</em></p>",
+            "description": "<p>For the moment you ask, and all the years that follow. Explore our collection of handcrafted engagement rings and find a piece that feels like them.</p>",
             "colour_style": "light",
-            "button_1_text": "Explore Christmas Gift Guides",
-            "button_1_link": "https://www.nataliemariejewellery.com/pages/gift-guides-2026",
+            "button_1_text": "Discover The Range",
+            "button_1_link": "shopify://collections/engagement-rings",
             "button_style": "underline"
           }
         },
@@ -125,7 +125,7 @@
           "type": "collection",
           "settings": {
             "title": "<p><strong>Collection</strong></p>",
-            "collection": "for-pieces-with-meaning",
+            "collection": "just-in-time",
             "show_product_info": true,
             "show_vendor": false,
             "show_color_swatch": false
@@ -140,12 +140,12 @@
         "grid_items_count": 10,
         "enable_natual_scroll": true,
         "subheading": "<p>Gift Guide</p>",
-        "title": "<p><em>For Pieces With Meaning</em></p>",
-        "description": "<p>For the quiet gestures, heartfelt sentiments and the love that deserves to be held close. Thoughtfully curated by Natalie, discover a selection of our community's most-loved pieces, from Sollune and Anam Cara to Ella, alongside personalised keepsakes</p>",
+        "title": "<p><em>Just In Time</em></p>",
+        "description": "<p>When the moment calls for something special, our&nbsp;<em>Just-In-Time</em> collection brings together a selection of pieces curated with gifting in mind. The perfect gifts when you want to give something meaningful, beautiful, and instantly cherished.</p>",
         "text_position": "left",
         "colour_style": "dark",
         "button_1_text": "Explore All",
-        "button_1_link": "shopify://collections/for-pieces-with-meaning",
+        "button_1_link": "shopify://collections/just-in-time",
         "button_2_text": "",
         "button_2_link": "shopify://collections/for-making-a-statement",
         "button_style": "underline"

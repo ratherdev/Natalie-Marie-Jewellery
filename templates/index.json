@@ -561,7 +561,7 @@
           "type": "collection",
           "settings": {
             "title": "<p><strong>Collection</strong></p>",
-            "collection": "for-telling-their-story",
+            "collection": "create-your-story",
             "show_product_info": true,
             "show_vendor": false,
             "show_color_swatch": false
@@ -575,13 +575,13 @@
         "enable_light": false,
         "grid_items_count": 16,
         "enable_natual_scroll": true,
-        "subheading": "<p>Gift Guide</p>",
-        "title": "<p><em>For Telling Their Story</em></p>",
+        "subheading": "<p>Gifting Focus&nbsp;</p>",
+        "title": "<p><em>Create Your Story&nbsp;</em></p>",
         "description": "<p>A story only you could tell, brought to life through the details you choose. Discover our collection of personalised treasures, from birthstone necklaces to initial charms and meaningful engravings.&nbsp;</p>",
         "text_position": "left",
         "colour_style": "dark",
         "button_1_text": "Discover The Range",
-        "button_1_link": "shopify://collections/for-telling-their-story",
+        "button_1_link": "shopify://collections/create-your-story",
         "button_2_text": "",
         "button_2_link": "",
         "button_style": "underline"

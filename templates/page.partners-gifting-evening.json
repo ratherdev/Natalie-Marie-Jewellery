@@ -15,8 +15,8 @@
         "template--16107012980905__39f713ce-2be9-44f1-9310-85b9ec69af48-167962820178899593-0": {
           "type": "image",
           "settings": {
-            "image": "shopify://shop_images/Bobby_Clark_Mobile_Sketches_Sollune.png",
-            "mobile_image": "shopify://shop_images/Bobby_Clark_Mobile_Sketches_Sollune.png"
+            "image": "shopify://shop_images/00_NMJ_XmasInvite_Creative_V4-01.jpg",
+            "mobile_image": "shopify://shop_images/00_NMJ_XmasInvite_Creative_V4-01.jpg"
           }
         }
       },
@@ -26,16 +26,16 @@
       "settings": {
         "enable_dark": false,
         "subheading": "<p><strong>JOIN US</strong></p>",
-        "title": "<p>Creative Mothers | The Art of Opposing Practices</p>",
-        "description": "<p>We warmly invite our community to join us for an intimate evening exploring the intersection of motherhood and creativity.</p><p>Join us for a live panel and Q&A hosted on the <strong>7th of May</strong> at our Paddington showroom. Hosted by Shona Munro, our Head Designer, featuring:<br/>- Bobby Clark, Melbourne-based Artist.<br/>- Tara Cooper, Director of Elce Swim.<br/>- Natalie Fitch, Founder of Natalie Marie Jewellery. <br/></p><p>Together, we will explore the ever evolving relationship between creative practice and motherhood, through thoughtful, honest conversation.</p><p>The evening will be accompanied by canapés and a selection of wines curated by <a href=\"https://winonawine.com/\" target=\"_blank\" title=\"https://winonawine.com/\">Winona</a>, with guests invited for an exclusive first look at our creative collaboration with Bobby Clark; a Sollune inspired mobile.</p><p>Guests will receive access to exclusive offers, <strong>20% off fine jewellery collection for one month + redeem ticket price on your order.*</strong></p><p>Limited tickets available, secure your place today.</p>",
-        "feature_text": "<p>A space for connection, <em>an opportunity to gather with like-minded women,</em> to listen, to share, <em>and to be part of an open and meaningful conversation.</em></p>",
+        "title": "<p><em>Partners Gifting Evening</em></p>",
+        "description": "<p>Join us for our Partners Gifting Evening: a relaxed, no-pressure hour with a drink on us and our co-founder Dan to point you in the right direction. Tell us a little about what makes her 'her', and we'll help you find something to make her Christmas extra special.</p><p></p><p><strong>Wednesday 16 December | 4 –7 pm&nbsp;</strong><br/>Avalon Showroom, 43 Old Barrenjoey Rd, Avalon Beach<br/><br/><strong>Thursday 17 December | 4 –7 pm&nbsp;</strong><br/>Paddington Showroom, 70 William St, Paddington<br/><br/><em>Reserve Your Spot Below</em></p>",
+        "feature_text": "<p><em>A gift she'll actually love, without the guesswork.</em></p>",
         "colour_style": "dark",
         "button_1_metaobject": "",
         "button_1_text": "",
         "button_1_link": "",
         "button_2_metaobject": "booking-creative-mothers-event",
         "button_2_text": "BOOK NOW",
-        "button_2_link": "",
+        "button_2_link": "https://NatalieMarieJewellery.as.me/?appointmentType=101094991",
         "button_style": "primary"
       }
     },
@@ -85,6 +85,7 @@
         "subheading": "",
         "title": "",
         "description": "",
+        "html": "",
         "colour_style": "dark",
         "button_1_text": "",
         "button_1_link": "",

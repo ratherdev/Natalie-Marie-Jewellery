@@ -49,6 +49,39 @@
         "button_style": "underline"
       }
     },
+    "add4ba56-5e9f-4505-8592-a45e0c9daf51": {
+      "type": "content-slider",
+      "blocks": {
+        "9c225558-164e-4699-ab9f-70acd9789493": {
+          "type": "collection",
+          "settings": {
+            "title": "<p><strong>Collection</strong></p>",
+            "collection": "just-in-time",
+            "show_product_info": true,
+            "show_vendor": false,
+            "show_color_swatch": true
+          }
+        }
+      },
+      "block_order": [
+        "9c225558-164e-4699-ab9f-70acd9789493"
+      ],
+      "settings": {
+        "enable_light": true,
+        "grid_items_count": 20,
+        "enable_natual_scroll": true,
+        "subheading": "<p><strong>GIFT GUIDE</strong></p>",
+        "title": "<p><em>Just In Time</em></p>",
+        "description": "<p>When the moment calls for something special, our&nbsp;<em>Just-In-Time</em> collection brings together a selection of pieces curated with gifting in mind. The perfect gifts when you want to give something meaningful, beautiful, and instantly cherished.</p>",
+        "text_position": "left",
+        "colour_style": "dark",
+        "button_1_text": "Shop All",
+        "button_1_link": "shopify://collections/just-in-time",
+        "button_2_text": "",
+        "button_2_link": "",
+        "button_style": "underline"
+      }
+    },
     "112a30e4-a267-406a-a245-0f5c0ab42213": {
       "type": "content-slider",
       "blocks": {
@@ -214,40 +247,6 @@
         "button_style": "underline"
       }
     },
-    "add4ba56-5e9f-4505-8592-a45e0c9daf51": {
-      "type": "content-slider",
-      "blocks": {
-        "9c225558-164e-4699-ab9f-70acd9789493": {
-          "type": "collection",
-          "settings": {
-            "title": "<p><strong>Collection</strong></p>",
-            "collection": "wedding-bands-for-him",
-            "show_product_info": true,
-            "show_vendor": false,
-            "show_color_swatch": true
-          }
-        }
-      },
-      "block_order": [
-        "9c225558-164e-4699-ab9f-70acd9789493"
-      ],
-      "disabled": true,
-      "settings": {
-        "enable_light": true,
-        "grid_items_count": 20,
-        "enable_natual_scroll": true,
-        "subheading": "<p><strong>Shop By Style </strong></p>",
-        "title": "<p>Men's <em>Wedding Rings</em></p>",
-        "description": "<p>Design-forward creations and classic renderings shape this collection of men’s Ceremonial bands. For the ultimate gesture of forever.</p>",
-        "text_position": "left",
-        "colour_style": "dark",
-        "button_1_text": "Shop All",
-        "button_1_link": "shopify://collections/wedding-bands-for-him",
-        "button_2_text": "",
-        "button_2_link": "",
-        "button_style": "underline"
-      }
-    },
     "732e5ea5-9a1d-4b67-983d-9a2a4c8e545f": {
       "type": "content-slider",
       "blocks": {
@@ -358,12 +357,12 @@
   "order": [
     "main",
     "d469c0ba-1ca5-4517-8eaf-346749a7ac37",
+    "add4ba56-5e9f-4505-8592-a45e0c9daf51",
     "112a30e4-a267-406a-a245-0f5c0ab42213",
     "f4cbf1ef-4a63-4243-92ce-30c74c264480",
     "2f49be64-87a3-4a0f-acaa-523f2c948a4f",
     "f9e39ec7-e645-46ae-9dbc-6e1d553ff208",
     "60fc5e9c-0f48-4004-a7bb-117ed02afc55",
-    "add4ba56-5e9f-4505-8592-a45e0c9daf51",
     "732e5ea5-9a1d-4b67-983d-9a2a4c8e545f",
     "25a802f4-35c6-4714-bf2e-555a50f3f689",
     "1680065391ebf6b294"

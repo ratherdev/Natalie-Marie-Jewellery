@@ -279,7 +279,7 @@
         "template--16177341137065__6cfc4a7c-d718-45d7-bad2-92ab0cb6adea-image-1": {
           "type": "image",
           "settings": {
-            "image": "shopify://shop_images/Journal_Imagery_2.png"
+            "image": "shopify://shop_images/IMG_7851.heic"
           }
         }
       },
@@ -506,7 +506,7 @@
         "image_WManzp": {
           "type": "image",
           "settings": {
-            "image": "shopify://shop_images/35_3002c912-e3d9-4677-b369-ef89154871a3.png",
+            "image": "shopify://shop_images/IMG_7544.heic",
             "apply_overlay": false,
             "devices": "mobile_desktop",
             "content_position": "underLeft",

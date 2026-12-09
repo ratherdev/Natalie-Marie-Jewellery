@@ -15,7 +15,7 @@
         "template--16177341137065__ec32b834-e4e2-4e87-8392-6d45f7b82d33-image-1": {
           "type": "image",
           "settings": {
-            "image": "shopify://shop_images/29_ab561496-c04d-4134-b1df-63e6e7f2829b.png"
+            "image": "shopify://shop_images/IMG_8172.heic"
           }
         }
       },
@@ -46,7 +46,7 @@
         "image_WpFtw6": {
           "type": "image",
           "settings": {
-            "image": "shopify://shop_images/IMG_6977.heic"
+            "image": "shopify://shop_images/IMG_7569.heic"
           }
         }
       },
@@ -137,27 +137,24 @@
     "fe4a59da-74f2-4522-93d1-709dd4b43c45": {
       "type": "content-list",
       "blocks": {
-        "template--16177341137065__fe4a59da-74f2-4522-93d1-709dd4b43c45-image-3": {
-          "type": "image",
+        "video_qpGmdX": {
+          "type": "video",
           "settings": {
-            "image": "shopify://shop_images/30_30bcea17-fcd7-4a0e-ada9-1a9fd97a50ee.png",
-            "apply_overlay": false,
+            "video": "shopify://files/videos/Saffron Ring.mp4",
+            "autoplay": true,
+            "loop": true,
             "devices": "mobile_desktop",
+            "apply_overlay": false,
             "content_position": "underLeft",
             "subheading": "",
             "title": "",
             "description": "",
             "description_mobile": "",
             "colour_style": "dark",
-            "button_1_metaobject": "",
             "button_1_text": "",
             "button_1_link": "",
-            "button_2_metaobject": "",
             "button_2_text": "",
             "button_2_link": "",
-            "button_3_metaobject": "",
-            "button_3_text": "",
-            "button_3_link": "",
             "button_style": "underline",
             "include_no_media_border": true,
             "metaobject_autoplay": "",
@@ -172,7 +169,7 @@
         "template--16177341137065__fe4a59da-74f2-4522-93d1-709dd4b43c45-image-1": {
           "type": "image",
           "settings": {
-            "image": "shopify://shop_images/28_27f9aec6-fe67-489f-8fd8-d86985c85916.png",
+            "image": "shopify://shop_images/IMG_7561.heic",
             "apply_overlay": false,
             "devices": "mobile_desktop",
             "content_position": "underLeft",
@@ -203,7 +200,7 @@
         }
       },
       "block_order": [
-        "template--16177341137065__fe4a59da-74f2-4522-93d1-709dd4b43c45-image-3",
+        "video_qpGmdX",
         "template--16177341137065__fe4a59da-74f2-4522-93d1-709dd4b43c45-image-1"
       ],
       "settings": {

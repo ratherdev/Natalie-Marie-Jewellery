@@ -361,27 +361,24 @@
     "content_list_8TRj6B": {
       "type": "content-list",
       "blocks": {
-        "image_rdgQcV": {
-          "type": "image",
+        "video_YkEjhi": {
+          "type": "video",
           "settings": {
-            "image": "shopify://shop_images/33_bc65dc67-6e63-4261-a43b-065023cc5684.png",
-            "apply_overlay": false,
+            "video": "shopify://files/videos/Saffron Ring (1).mp4",
+            "autoplay": true,
+            "loop": true,
             "devices": "mobile_desktop",
+            "apply_overlay": false,
             "content_position": "underLeft",
             "subheading": "",
             "title": "",
             "description": "",
             "description_mobile": "",
             "colour_style": "dark",
-            "button_1_metaobject": "",
             "button_1_text": "",
             "button_1_link": "",
-            "button_2_metaobject": "",
             "button_2_text": "",
             "button_2_link": "",
-            "button_3_metaobject": "",
-            "button_3_text": "",
-            "button_3_link": "",
             "button_style": "underline",
             "include_no_media_border": true,
             "metaobject_autoplay": "",
@@ -396,7 +393,7 @@
         "image_LacbEU": {
           "type": "image",
           "settings": {
-            "image": "shopify://shop_images/34.png",
+            "image": "shopify://shop_images/IMG_0242_1.heic",
             "apply_overlay": false,
             "devices": "mobile_desktop",
             "content_position": "underLeft",
@@ -427,7 +424,7 @@
         }
       },
       "block_order": [
-        "image_rdgQcV",
+        "video_YkEjhi",
         "image_LacbEU"
       ],
       "settings": {

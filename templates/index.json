@@ -12,6 +12,23 @@
     "097f4421-1065-41b5-b18d-fa4b0294968a": {
       "type": "slideshow",
       "blocks": {
+        "template--16086483075241__097f4421-1065-41b5-b18d-fa4b0294968a-16774726526107df29-0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/UntitledDesign_16_a4b264b9-c4ec-462a-b086-a1cd839bcdd9.png",
+            "mobile_image": "shopify://shop_images/UntitledDesign_16_a4b264b9-c4ec-462a-b086-a1cd839bcdd9.png",
+            "apply_overlay": true,
+            "fifty_fifty": true,
+            "content_position": "bottomLeft",
+            "subheading": "<p><strong>Already A&nbsp;Favourite</strong></p>",
+            "title": "<p><em>Meet Rosanna</em></p>",
+            "description": "<p>The Rosanna Ring has already become a community favourite, and we’re so pleased to share it with you as a part of our Signature Collection.</p>",
+            "colour_style": "light",
+            "button_1_text": "Shop Now",
+            "button_1_link": "shopify://collections/laboratory-grown-diamond-wedding-rings",
+            "button_style": "underline"
+          }
+        },
         "177ec424-4f77-417c-abfd-95b841c1986f": {
           "type": "image",
           "settings": {
@@ -26,23 +43,6 @@
             "colour_style": "light",
             "button_1_text": "Shop Now",
             "button_1_link": "shopify://collections/just-in-time",
-            "button_style": "underline"
-          }
-        },
-        "template--16086483075241__097f4421-1065-41b5-b18d-fa4b0294968a-16774726526107df29-0": {
-          "type": "image",
-          "settings": {
-            "image": "shopify://shop_images/Untitled_-_26_August_2026_at_14.54.19.png",
-            "mobile_image": "shopify://shop_images/For_pieces_with_meaning_1.png",
-            "apply_overlay": true,
-            "fifty_fifty": true,
-            "content_position": "bottomRight",
-            "subheading": "<p><em>A Moment to Look Forward To</em></p>",
-            "title": "<p><em>Planning A 2027 &nbsp;Proposal?</em></p>",
-            "description": "<p>For the moment you ask, and all the years that follow. Explore our collection of handcrafted engagement rings and find a piece that feels like them.</p>",
-            "colour_style": "light",
-            "button_1_text": "Discover The Range",
-            "button_1_link": "shopify://collections/engagement-rings",
             "button_style": "underline"
           }
         },
@@ -105,8 +105,8 @@
         }
       },
       "block_order": [
-        "177ec424-4f77-417c-abfd-95b841c1986f",
         "template--16086483075241__097f4421-1065-41b5-b18d-fa4b0294968a-16774726526107df29-0",
+        "177ec424-4f77-417c-abfd-95b841c1986f",
         "video_qWnByf",
         "56bb69ec-fd48-426b-8115-26a4ed674f40",
         "a917b1c4-d9a7-463a-b2cf-d26e83df324c"

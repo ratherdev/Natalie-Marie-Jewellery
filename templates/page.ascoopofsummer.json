@@ -188,6 +188,7 @@
         },
         "a7c47af5-c18a-4e4c-a9b7-8e894211a547": {
           "type": "shopify://apps/instafeed/blocks/app-block/c447db20-095d-4a10-9725-b5977662c9d5",
+          "disabled": true,
           "settings": {
             "title": "",
             "title_color": "",

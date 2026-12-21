@@ -15,27 +15,28 @@
         "template--16107012980905__39f713ce-2be9-44f1-9310-85b9ec69af48-167962820178899593-0": {
           "type": "image",
           "settings": {
-            "image": "shopify://shop_images/Screenshot_2026-12-09_at_1.59.04_pm.png",
-            "mobile_image": "shopify://shop_images/Screenshot_2026-12-09_at_1.59.04_pm.png"
+            "image": "shopify://shop_images/NMJ_Messina_AScoopofSummer_Social-01.jpg",
+            "mobile_image": "shopify://shop_images/NMJ_Messina_AScoopofSummer_Social-01.jpg"
           }
         }
       },
       "block_order": [
         "template--16107012980905__39f713ce-2be9-44f1-9310-85b9ec69af48-167962820178899593-0"
       ],
+      "custom_css": [],
       "settings": {
         "enable_dark": false,
-        "subheading": "<p><strong>JOIN US</strong></p>",
-        "title": "<p><em>Partners Gifting Evening</em></p>",
-        "description": "<p>Join us for our Partners Gifting Evening: a relaxed, no-pressure hour with a drink on us and our team to point you in the right direction. Tell us a little about what makes her 'her', and we'll help you find something to make her Christmas extra special.</p><p></p><p><strong>Wednesday 16 December | 4 –7 pm&nbsp;</strong></p><p>Paddington Showroom, 70 William St, Paddington<br/><br/><strong>Thursday 17 December | 4 –7 pm&nbsp;</strong><br/>Avalon Showroom, 43 Old Barrenjoey Rd, Avalon Beach<br/><br/><em>Reserve Your Spot Below</em></p>",
-        "feature_text": "<p><em>A gift she'll actually love, without the guesswork.</em></p>",
+        "subheading": "<p><strong>Natalie Marie JEWELLERY X MESSINA GELATO</strong></p>",
+        "title": "<p><em>A Scoop Of Summer</em></p>",
+        "description": "<p>The return of our much-loved Sashi and Sana necklaces calls for a little (or a lot of) celebration. This summer, we’ve partnered with our friends at <em><strong>Gelato Messina</strong></em> to bring our new seasonal palette to life, pairing five colourways with five of their signature flavours.</p><p>Join us at our Avalon Showroom to discover the collection and enjoy a sweet treat on us.</p><p><strong>Saturday, January 16<br/>10am – 2pm</strong></p><p><br/>43 Old Barrenjoey Rd, Avalon Beach<br/></p>",
+        "feature_text": "<p><em>Five expressions of summer, as interpreted by NMJ and Gelato Messina.</em></p>",
         "colour_style": "dark",
         "button_1_metaobject": "",
         "button_1_text": "",
         "button_1_link": "",
         "button_2_metaobject": "",
-        "button_2_text": "BOOK NOW",
-        "button_2_link": "https://NatalieMarieJewellery.as.me/",
+        "button_2_text": "Reserve Your Scoop",
+        "button_2_link": "",
         "button_style": "primary"
       }
     },

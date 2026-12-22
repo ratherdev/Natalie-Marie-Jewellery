@@ -212,8 +212,8 @@
       ],
       "settings": {
         "include_margins": true,
-        "subheading": "<p><strong>Instagram</strong></p>",
-        "title": "<p>Shop our <em>feed</em></p>",
+        "subheading": "",
+        "title": "",
         "description": "",
         "colour_style": "dark",
         "button_1_text": "",

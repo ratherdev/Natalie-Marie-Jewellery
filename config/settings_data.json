@@ -270,7 +270,7 @@
               "push_1_image": "shopify://shop_images/For_pieces_with_meaning_2.png",
               "push_1_heading": "Book An Appointment",
               "push_1_url": "shopify://pages/book-appointment",
-              "push_2_image": "shopify://shop_images/For_pieces_with_meaning_1.png",
+              "push_2_image": "shopify://shop_images/Sana_Necklace_-_Rhodonite_Header_3.png",
               "push_2_heading": "Signature Designs",
               "push_2_url": "shopify://collections/signature-designs",
               "push_3_heading": "",
@@ -281,10 +281,10 @@
             "type": "mega_menu",
             "settings": {
               "navigation_mega_menu": "WEDDING",
-              "push_1_image": "shopify://shop_images/For_pieces_with_meaning_3.png",
+              "push_1_image": "shopify://shop_images/Sana_Necklace_-_Rhodonite_Header_4.png",
               "push_1_heading": "Wedding Rings",
               "push_1_url": "shopify://collections/wedding-rings-all",
-              "push_2_image": "shopify://shop_images/For_pieces_with_meaning_5.png",
+              "push_2_image": "shopify://shop_images/Sana_Necklace_-_Rhodonite_Header_5.png",
               "push_2_heading": "Book a Wedding Band Appointment",
               "push_2_url": "shopify://pages/book-an-appointment-ceremonial-atelier",
               "push_3_heading": "",
@@ -320,15 +320,15 @@
             "type": "mega_menu",
             "settings": {
               "navigation_mega_menu": "FINE JEWELLERY",
-              "push_1_image": "shopify://shop_images/6_1a8c5f75-c751-4e0b-9422-a338271d959a.png",
-              "push_1_heading": "For Making A Statement Gift Guide",
-              "push_1_url": "shopify://collections/for-making-a-statement",
-              "push_2_image": "shopify://shop_images/For_pieces_with_meaning.png",
-              "push_2_heading": "For Pieces With Meaning Gift Guide",
-              "push_2_url": "shopify://collections/for-pieces-with-meaning",
-              "push_3_image": "shopify://shop_images/For_pieces_with_meaning_4.png",
-              "push_3_heading": "For Marking Forever Gift Guide",
-              "push_3_url": "shopify://collections/for-marking-forever"
+              "push_1_image": "shopify://shop_images/Sana_Necklace_-_Rhodonite_Header_6.png",
+              "push_1_heading": "Discover Tennis Bracelets",
+              "push_1_url": "shopify://collections/tennis-bracelets",
+              "push_2_image": "shopify://shop_images/Sana_Necklace_-_Rhodonite_Header_7.png",
+              "push_2_heading": "Explore Necklaces to Wear & Layer",
+              "push_2_url": "shopify://collections/necklaces",
+              "push_3_image": "shopify://shop_images/Sana_Necklace_-_Rhodonite_Header_8.png",
+              "push_3_heading": "Shop Bridal Jewellery",
+              "push_3_url": "shopify://collections/for-the-bride"
             }
           },
           "mega_menu_YiFcRB": {

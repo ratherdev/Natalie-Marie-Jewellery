@@ -417,6 +417,7 @@
       "block_order": [
         "ai_gen_block_05362b6_iq6QTA"
       ],
+      "disabled": true,
       "name": "Masonry gallery",
       "settings": {}
     },
@@ -589,35 +590,35 @@
         "image_GjBazG": {
           "type": "image",
           "settings": {
-            "image": "shopify://shop_images/15_963254db-705b-4a24-8a98-14a00dfe98fe.png",
+            "image": "shopify://shop_images/Journal_Crops_14_c7e760a2-a415-4c4d-b416-22053e33d190.png",
             "link": ""
           }
         },
         "image_HeaN8f": {
           "type": "image",
           "settings": {
-            "image": "shopify://shop_images/Screenshot_2026-01-22_at_12.36.16_pm.png",
+            "image": "shopify://shop_images/3_c8a327c3-ae64-46e4-b8e5-e6cb54c0d188.png",
             "link": ""
           }
         },
         "image_QQ7VEb": {
           "type": "image",
           "settings": {
-            "image": "shopify://shop_images/17_e3df71d6-9aea-4629-9d69-bf015e9a2c23.png",
+            "image": "shopify://shop_images/6_4f63248e-d45f-4168-9955-d2823b6763e5.png",
             "link": ""
           }
         },
         "image_8xXL8q": {
           "type": "image",
           "settings": {
-            "image": "shopify://shop_images/19_2dc68804-9c39-4479-b430-ad5898ba3ea5.png",
+            "image": "shopify://shop_images/4_c79c6a86-3723-4217-b88a-1b0dcb684d6d.png",
             "link": ""
           }
         },
         "image_UTXFYP": {
           "type": "image",
           "settings": {
-            "image": "shopify://shop_images/Screenshot_2026-01-22_at_12.35.56_pm.png",
+            "image": "shopify://shop_images/8_976502a0-8fa3-41df-8369-ccb37166a361.png",
             "link": ""
           }
         }
@@ -629,12 +630,11 @@
         "image_8xXL8q",
         "image_UTXFYP"
       ],
-      "disabled": true,
       "settings": {
         "enable_dark": false,
         "remove_spacing_bottom": false,
         "subheading": "",
-        "title": "<p>“Putting our relationship first has had the most beautiful knock-on effect on everything that follows.”</p>",
+        "title": "<p>“All I ever really hoped for was that the <em>pieces I made would find meaningful places </em>in people's lives.”</p>",
         "description": "",
         "feature_text": "",
         "colour_style": "dark",

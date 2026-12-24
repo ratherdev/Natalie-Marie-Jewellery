@@ -361,6 +361,67 @@
         "button_style": "underline"
       }
     },
+    "off_grid_HhNffM": {
+      "type": "off-grid",
+      "blocks": {
+        "image_GjBazG": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Journal_Crops_14_c7e760a2-a415-4c4d-b416-22053e33d190.png",
+            "link": ""
+          }
+        },
+        "image_HeaN8f": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/3_c8a327c3-ae64-46e4-b8e5-e6cb54c0d188.png",
+            "link": ""
+          }
+        },
+        "image_QQ7VEb": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/6_4f63248e-d45f-4168-9955-d2823b6763e5.png",
+            "link": ""
+          }
+        },
+        "image_8xXL8q": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/4_c79c6a86-3723-4217-b88a-1b0dcb684d6d.png",
+            "link": ""
+          }
+        },
+        "image_UTXFYP": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/8_976502a0-8fa3-41df-8369-ccb37166a361.png",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "image_GjBazG",
+        "image_HeaN8f",
+        "image_QQ7VEb",
+        "image_8xXL8q",
+        "image_UTXFYP"
+      ],
+      "settings": {
+        "enable_dark": false,
+        "remove_spacing_bottom": false,
+        "subheading": "",
+        "title": "<p>“All I ever really hoped for was that the <em>pieces I made would find meaningful places </em>in people's lives.”</p>",
+        "description": "",
+        "feature_text": "",
+        "colour_style": "dark",
+        "button_1_text": "",
+        "button_1_link": "",
+        "button_2_text": "",
+        "button_2_link": "",
+        "button_style": "underline"
+      }
+    },
     "blocks_YEwwQf": {
       "type": "_blocks",
       "blocks": {
@@ -584,67 +645,6 @@
         "button_style": "underline"
       }
     },
-    "off_grid_HhNffM": {
-      "type": "off-grid",
-      "blocks": {
-        "image_GjBazG": {
-          "type": "image",
-          "settings": {
-            "image": "shopify://shop_images/Journal_Crops_14_c7e760a2-a415-4c4d-b416-22053e33d190.png",
-            "link": ""
-          }
-        },
-        "image_HeaN8f": {
-          "type": "image",
-          "settings": {
-            "image": "shopify://shop_images/3_c8a327c3-ae64-46e4-b8e5-e6cb54c0d188.png",
-            "link": ""
-          }
-        },
-        "image_QQ7VEb": {
-          "type": "image",
-          "settings": {
-            "image": "shopify://shop_images/6_4f63248e-d45f-4168-9955-d2823b6763e5.png",
-            "link": ""
-          }
-        },
-        "image_8xXL8q": {
-          "type": "image",
-          "settings": {
-            "image": "shopify://shop_images/4_c79c6a86-3723-4217-b88a-1b0dcb684d6d.png",
-            "link": ""
-          }
-        },
-        "image_UTXFYP": {
-          "type": "image",
-          "settings": {
-            "image": "shopify://shop_images/8_976502a0-8fa3-41df-8369-ccb37166a361.png",
-            "link": ""
-          }
-        }
-      },
-      "block_order": [
-        "image_GjBazG",
-        "image_HeaN8f",
-        "image_QQ7VEb",
-        "image_8xXL8q",
-        "image_UTXFYP"
-      ],
-      "settings": {
-        "enable_dark": false,
-        "remove_spacing_bottom": false,
-        "subheading": "",
-        "title": "<p>“All I ever really hoped for was that the <em>pieces I made would find meaningful places </em>in people's lives.”</p>",
-        "description": "",
-        "feature_text": "",
-        "colour_style": "dark",
-        "button_1_text": "",
-        "button_1_link": "",
-        "button_2_text": "",
-        "button_2_link": "",
-        "button_style": "underline"
-      }
-    },
     "main": {
       "type": "main-article",
       "settings": {
@@ -668,11 +668,11 @@
     "d94b5d55-eb15-4cf4-80d0-eaa6ad65a4fc",
     "6cfc4a7c-d718-45d7-bad2-92ab0cb6adea",
     "800eebd7-962e-4fa6-bc5d-8b818a1ba455",
+    "off_grid_HhNffM",
     "blocks_YEwwQf",
     "content_list_aPrk3W",
     "content_list_BbaEny",
     "content_list_4EccVk",
-    "off_grid_HhNffM",
     "main"
   ]
 }
